@@ -7,7 +7,7 @@ Riscrithm began with a straightforward idea: make low-level programming feel les
 The next major version takes that idea further. It brings typed values, structures, compile-time lists, clearer memory expressions, function contracts, and a standard library into a more coherent language.
 
 > [!IMPORTANT]
-> **This README is a showroom, not the full reference.** For the established v1.0 and v1.1 syntax, examples, and practical guidance, see [`MANUAL.PDF`](./MANUAL.PDF). For a first look at the next major version, see [`TEASER.PDF`](./TEASER.PDF).
+> **This README is a showroom, not the full reference.** For the established v1.0 and v1.1 syntax, examples, and practical guidance, see [`MANUAL`](./MANUAL.pdf). For a first look at the next major version, see [`TEASER`](./TEASER.pdf).
 
 ## Nearly a year of shaping the language
 
@@ -116,7 +116,7 @@ The v2.0 syntax has been finalized at the design level. The current work is focu
 
 | Looking for... | Start here |
 |---|---|
-| v1.0 and v1.1 guide, reference, and practical examples | [`MANUAL.PDF`](./MANUAL.PDF) |
-| Selected additions and design direction for v2.0 | [`TEASER.PDF`](./TEASER.PDF) |
+| v1.0 and v1.1 guide, reference, and practical examples | [`MANUAL`](./MANUAL.pdf) |
+| Selected additions and design direction for v2.0 | [`TEASER`](./TEASER.pdf) |
 
 Riscrithm is still being built. This is the next chapter, not the last page.
